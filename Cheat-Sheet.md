@@ -56,6 +56,10 @@ drive_base.settings(straight_speed=300)
 # Value is degrees to spin.
 # Positive is right/clockwise; Negative is left/counter-clockwise
 drive_base.turn(90)
+
+# OPTIONAL (add this before turning)
+# Default speed is 200, but can change as needed (Minimum = 4, Max = 977)
+drive_base.settings(turn_acceleration=100) # turn slower
 ```
 
 ## Sweeping Turn
