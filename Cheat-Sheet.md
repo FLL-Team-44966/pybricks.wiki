@@ -44,10 +44,6 @@ drive_base.use_gyro(True)
 ```python
 # Drive forward by 500mm (half a meter)
 drive_base.straight(500)
-
-# OPTIONAL (add this before driving)
-# Default speed is 200, but can change as needed (Minimum = 4, Max = 977)
-drive_base.settings(straight_speed=300)
 ```
 
 ## Spin in Place Turn
@@ -56,10 +52,6 @@ drive_base.settings(straight_speed=300)
 # Value is degrees to spin.
 # Positive is right/clockwise; Negative is left/counter-clockwise
 drive_base.turn(90)
-
-# OPTIONAL (add this before turning)
-# Default speed is 200, but can change as needed (Minimum = 4, Max = 977)
-drive_base.settings(turn_acceleration=100) # turn slower
 ```
 
 ## Sweeping Turn
@@ -79,6 +71,27 @@ drive_base.arc(100, angle=90)
 # Angle is robot heading end. [positive is forward; negative is backward]
 drive_base.arc(56, angle=90)
 ```
+
+# Speed Changes
+
+The following are OPTIONAL ways to change the speed the `drive_base` moves.
+Add these changes for `settings()` before before any code that drives or turns.
+
+## Drive Faster
+
+```python
+# Default speed is 200, but can change as needed (Minimum = 4, Max = 977)
+drive_base.settings(straight_speed=300)
+```
+
+## Turn Slower
+
+```python
+# Default speed is 200, but can change as needed (Minimum = 4, Max = 977)
+drive_base.settings(turn_acceleration=100)
+```
+
+# Motor Control
 
 ## Move a motor a number of degrees
 
