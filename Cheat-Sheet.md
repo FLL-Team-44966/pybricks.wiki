@@ -111,6 +111,24 @@ front_motor.run_target(500,0)
 rear_motor.run_target(500,0)
 ```
 
+# Multitasking
+
+Run multiple operations at the same time.
+See more at https://docs.pybricks.com/en/stable/tools/index.html?highlight=multi#multitasking
+
+```python
+# add this to top with the other imports
+from pybricks.tools import multitask, run_task
+
+async def drive_and_lift():
+    await multitask(drive_base.straight(100), front_motor.run_angle(500, 90))
+
+# Runs from start to finish while blocking the rest of the program
+run_task(drive_and_lift())
+
+```
+
+
 # General Utilities
 
 ## Print to console examples
