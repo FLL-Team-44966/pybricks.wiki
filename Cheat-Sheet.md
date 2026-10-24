@@ -103,7 +103,7 @@ front_motor.run_angle(500, 360)
 
 # Formatting
 
-'''python
+```python
 ###################################
 # Mission specific code is below:
 
@@ -117,7 +117,7 @@ front_motor.run_angle(500, 360)
 ## DESCRIBE SHORT OVERVIEW
 
 #START: DESCRIBE WHERE TO START THE ROBOT
-'''
+```
 
 ## Reset all motors to absolute zero at start of program (shortest path)
 
