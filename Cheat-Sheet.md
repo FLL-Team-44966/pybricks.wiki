@@ -34,6 +34,17 @@ drive_base.use_gyro(True)
 
 ###################################
 # Mission specific code is below:
+
+#CODE OWNERS
+
+
+#### MISSION NAME
+
+
+###Navigation 1 or Operation 1
+## DESCRIBE SHORT OVERVIEW
+
+#START: DESCRIBE WHERE TO START THE ROBOT
 ```
 
 
@@ -101,23 +112,7 @@ drive_base.settings(turn_acceleration=100)
 front_motor.run_angle(500, 360)
 ```
 
-# Formatting
 
-```python
-###################################
-# Mission specific code is below:
-
-#CODE OWNERS
-
-
-#### MISSION NAME
-
-
-###Navigation 1 or Operation 1
-## DESCRIBE SHORT OVERVIEW
-
-#START: DESCRIBE WHERE TO START THE ROBOT
-```
 
 ## Reset all motors to absolute zero at start of program (shortest path)
 
@@ -128,6 +123,8 @@ right_motor.run_target(500,0)
 front_motor.run_target(500,0)
 rear_motor.run_target(500,0)
 ```
+
+
 
 # Multitasking
 
